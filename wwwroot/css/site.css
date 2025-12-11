@@ -1,0 +1,268 @@
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.display-4 {
+    color: white;
+    font-weight: bold;
+}
+
+#carouselSlides {
+    width: 100vw;
+    max-width: 100%;
+    height: 70vh;
+    overflow: hidden;
+    margin-top: 0.2%;
+}
+
+#carouselSlides img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.full-width {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+}
+
+.options-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.option-card {
+    background: white;
+    padding: 20px;
+    width: 200px; /* tamaño de la card */
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.option-card img {
+    width: 60px; /* tamaño pequeño de la imagen */
+    height: 60px;
+    object-fit: contain; 
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.option-card a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    color: #263158; 
+}
+
+.option-card a {
+    color: #263158;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    pointer-events: auto;
+}
+
+.option-card a:hover {
+    text-decoration: underline;
+}
+
+p {
+    color: white;
+    text-align: center;
+    font-size: larger;
+}
+
+.btn:focus, 
+.btn:active:focus, 
+.btn-link.nav-link:focus, 
+.form-control:focus, 
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+    background-color: #263158;
+}
+
+.card-img {
+    object-fit: contain;
+    width: 20px;
+}
+
+/* ================================
+   ESTILOS PARA CRUD (FORMULARIOS)
+   ================================ */
+
+/* Títulos */
+.crud-title {
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Contenedor general del CRUD */
+.crud-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+    max-width: 500px;
+    margin: 30px auto;
+    align-content: center;
+    place-items: center;
+    text-align: center;
+}
+
+    /* Labels */
+.crud-container label {
+    font-weight: 600;
+    color: #263158;
+}
+
+    /* Inputs y selects */
+.crud-container .form-control {
+    border-radius: 10px;
+    border: 1px solid #aaa;
+    padding: 10px 12px;
+}
+
+.crud-container .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13,110,253,0.5);
+}
+
+/* Botones */
+.btn-primary, .btn-success, .btn-warning, .btn-danger {
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 10px 20px;
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+.btn-warning:hover,
+.btn-danger:hover {
+    transform: scale(1.03);
+}
+
+/* Tabla del Index */
+.crud-table {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+.crud-table thead {
+    background: #263158;
+    color: white;
+}
+
+.crud-table th, 
+.crud-table td {
+    padding: 14px !important;
+}
+
+ .crud-table tr:hover {
+     background: #e9e9e9;
+ }
+
+/* Botones de Index */
+.table-actions a {
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+.details-title {
+    color: white;
+}
+
+.create-new {
+    background-color: white;
+    max-width: 700px;
+    margin: 40px auto;
+    border-radius: 15px;
+    color: #263158;
+}
+
+
+/* ====================================
+   ESTILOS ESPECIALES PARA DELETE
+   ==================================== */
+
+.delete-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+    max-width: 700px;
+    margin: 40px auto;
+    border-left: 8px solid #dc3545; 
+}
+
+.delete-title {
+    text-align: center;
+    color: #e9e9e9;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    background-color: #ff4d4d;
+    max-width: 700px;
+    margin: 40px auto;
+    border-radius: 15px;
+}
+
+.delete-warning {
+    text-align: center;
+    font-size: 18px;
+    color: #b30000;
+    margin-bottom: 20px;
+}
+
+.delete-details dt {
+    font-weight: 700;
+    color: #263158;
+}
+
+.delete-details dd {
+    margin-bottom: 12px;
+    color: #444;
+}
+
+.delete-buttons {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.delete-buttons .btn-danger {
+    padding: 10px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+}
+
+.delete-buttons .btn-secondary {
+     margin-left: 10px;
+     padding: 10px 25px;
+     font-weight: 600;
+     border-radius: 10px;
+}
+

@@ -1,0 +1,38 @@
+﻿@model ProyectoFinal.Models.MedioPago
+
+@{
+    ViewData["Title"] = "Detalles";
+    Layout = "_Layout";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Details</title>
+</head>
+<body>
+
+<div>
+        <h4 class="details-title">Medio de Pago</h4>
+    <hr />
+        <div class="row crud-title">
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Tipo)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Tipo)
+        </dd>
+    </dl>
+</div>
+    </div>
+    <div class="form-group">
+        <a asp-action="Edit" asp-route-id="@Model?.IdMedioPago" class="btn btn-primary">Editar</a>
+    </div>
+    <div class="form-group">
+        <a asp-action="Index" class="btn btn-secondary">Volver</a>
+    </div>
+</body>
+</html>

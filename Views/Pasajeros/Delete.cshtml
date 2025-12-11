@@ -1,0 +1,55 @@
+﻿@model ProyectoFinal.Models.Pasajero
+
+@{
+    Layout = "_Layout";
+}
+
+<h2 class="delete-title">Eliminar Pasajero</h2>
+
+<div class="delete-container">
+
+    <p class="delete-warning">
+        ¿Estás seguro de que deseas eliminar este registro?
+        <br />Esta acción no se puede deshacer.
+    </p>
+
+    <hr />
+
+    <dl class="row delete-details">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Nombre)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Nombre)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Apellido)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Apellido)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Correo)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Correo)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Celular)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Celular)
+        </dd>
+    </dl>
+    
+    <div class="delete-buttons">
+        <form asp-action="Delete" style="display:inline;">
+            <input type="hidden" asp-for="IdPasajero" />
+            <button type="submit" class="btn btn-danger">Eliminar</button>
+        </form>
+
+        <a asp-action="Index" class="btn btn-secondary">
+            Cancelar
+        </a>
+    </div>
+</div>

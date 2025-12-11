@@ -1,0 +1,81 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.7 Chrome/138.0.7204.251 Electron/37.7.1 Safari/537.36" version="28.2.7">
+  <diagram name="Página-1" id="ZAZk65td9gyu1vCJHq9b">
+    <mxGraphModel dx="1042" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sasi76Fnekn2-7RC0X6R-5" value="Pasajero" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="185" y="177" width="160" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-6" value="&lt;b&gt;pk &lt;/b&gt;id_pasajero: int AI&lt;div&gt;nombre: string (50)&lt;/div&gt;&lt;div&gt;apellido: string (50)&amp;nbsp;&lt;/div&gt;&lt;div&gt;correo: string (50)&lt;/div&gt;&lt;div&gt;celular: string (20)&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-5">
+          <mxGeometry y="26" width="160" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-7" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-5">
+          <mxGeometry y="160" width="160" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-8" value="&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-5">
+          <mxGeometry y="168" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-9" value="Tiquete" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="505" y="177" width="160" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-10" value="&lt;b&gt;pk &lt;/b&gt;id_tiquete: int AI&lt;div&gt;origen: string (50)&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;destino&lt;/span&gt;: string (50)&amp;nbsp;&lt;/div&gt;&lt;div&gt;hora_salida: hora&lt;/div&gt;&lt;div&gt;costo: float&lt;/div&gt;&lt;div&gt;&lt;b&gt;fk &lt;/b&gt;id_pasajero&lt;/div&gt;&lt;div&gt;&lt;b&gt;fk &lt;/b&gt;id_factura&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-9">
+          <mxGeometry y="26" width="160" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-11" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-9">
+          <mxGeometry y="160" width="160" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-12" value="&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-9">
+          <mxGeometry y="168" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-13" value="Factura" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="505" y="457" width="160" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-14" value="&lt;b&gt;pk &lt;/b&gt;id_factura: int AI&lt;div&gt;&lt;b&gt;fk &lt;/b&gt;id_pasajero&lt;/div&gt;&lt;div&gt;&lt;b&gt;fk &lt;/b&gt;id_medio_pago&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-13">
+          <mxGeometry y="26" width="160" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-15" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-13">
+          <mxGeometry y="160" width="160" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-16" value="&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-13">
+          <mxGeometry y="168" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-17" value="Medio_pago" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="825" y="177" width="160" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-18" value="&lt;b&gt;pk &lt;/b&gt;id_medio_pago: int AI&lt;div&gt;tipo: combobox&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-17">
+          <mxGeometry y="26" width="160" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-19" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-17">
+          <mxGeometry y="160" width="160" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-20" value="&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sasi76Fnekn2-7RC0X6R-17">
+          <mxGeometry y="168" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.022;entryY=0.648;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.002;exitY=0.104;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sasi76Fnekn2-7RC0X6R-6" target="sasi76Fnekn2-7RC0X6R-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.002;entryY=0.212;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.017;exitY=0.11;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sasi76Fnekn2-7RC0X6R-6" target="sasi76Fnekn2-7RC0X6R-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="385" y="218" />
+              <mxPoint x="385" y="511" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.02;entryY=0.099;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.008;exitY=0.349;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sasi76Fnekn2-7RC0X6R-14" target="sasi76Fnekn2-7RC0X6R-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sasi76Fnekn2-7RC0X6R-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.012;entryY=0.755;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.008;exitY=0.093;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="sasi76Fnekn2-7RC0X6R-14" target="sasi76Fnekn2-7RC0X6R-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="357" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="425" y="496" />
+              <mxPoint x="425" y="304" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

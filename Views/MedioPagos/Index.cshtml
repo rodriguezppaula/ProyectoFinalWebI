@@ -1,0 +1,36 @@
+﻿@model IEnumerable<ProyectoFinal.Models.MedioPago>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+    <title>Index</title>
+
+<table class="table crud-table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Tipo)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Tipo)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.IdMedioPago">Editar</a> |
+                <a asp-action="Details" asp-route-id="@item.IdMedioPago">Detalles</a> |
+                <a asp-action="Delete" asp-route-id="@item.IdMedioPago">Eliminar</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+
+<p class="create-new">
+    <a asp-action="Create">Crear Nuevo Medio de Pago</a>
+</p>

@@ -1,0 +1,53 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center">
+    <h1 class="display-4"> TERMINAL DE TRANSPORTES </h1>
+
+    <div class="full-width">
+    <div id="carouselSlides" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img class="d-block w-100" src="img\banner3.png" alt="First slide">
+            </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="img\BANNER-WEB-TTM2.png" alt="Second slide">
+            </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="img\images.png" alt="Third slide">
+            </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="img\banner-web1.jpg" alt="Four slide">
+            </div>
+
+        </div>
+        <a class="carousel-control-prev" href="#carouselSlides" role="button" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </a>
+        <a class="carousel-control-next" href="#carouselSlides" role="button" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </a>
+    </div>
+    </div>
+
+    <p> Elije una opción: </p>
+    <div class="options-container">
+        <div class="option-card">
+            <img class="card-img-top" src="img/pasajero.png" alt="Card image cap">
+            <a asp-controller="Pasajeros" asp-action="Index">Pasajero</a>
+        </div>
+        <div class="option-card">
+            <img class="card-img-top" src="img/tiquete.jpg" alt="Card image cap">
+            <a asp-controller="Tiquetes" asp-action="Index">Tiquetes</a>
+        </div>
+        <div class="option-card">
+            <img class="card-img-top" src="img/factura.jpg" alt="Card image cap">
+            <a asp-controller="Facturas" asp-action="Index">Facturas</a>
+        </div>
+        <div class="option-card">
+            <img class="card-img-top" src="img/medioPago.png" alt="Card image cap">
+            <a asp-controller="MedioPagos" asp-action="Index">Conoce los medios de pago</a>
+        </div>
+    </div>
+</div>

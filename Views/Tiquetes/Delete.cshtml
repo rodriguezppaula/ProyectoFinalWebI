@@ -1,0 +1,51 @@
+﻿@model ProyectoFinal.Models.Tiquete
+
+@{
+    ViewData["Title"] = "Eliminar";
+    Layout = "_Layout"; 
+}
+
+<h2 class="delete-title">Eliminar Tiquete</h2>
+
+<div class="delete-container">
+
+    <p class="delete-warning">
+        ¿Estás seguro de que deseas eliminar este registro?
+        <br />Esta acción no se puede deshacer.
+    </p>
+
+    <hr />
+
+    <dl class="row delete-details">
+        <dt class="col-sm-3">Destino:</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Destino)</dd>
+
+        <dt class="col-sm-3">Origen:</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Origen)</dd>
+
+        <dt class="col-sm-3">Hora de Salida:</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.HoraSalida)</dd>
+
+        <dt class="col-sm-3">Costo:</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Costo)</dd>
+
+        <dt class="col-sm-3">Pasajero:</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Pasajero.Nombre)</dd>
+
+        <dt class="col-sm-3">Factura:</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.IdFactura)</dd>
+    </dl>
+
+    <div class="delete-buttons">
+        <form asp-action="Delete" style="display:inline;">
+            <input type="hidden" asp-for="IdTiquete" />
+            <button type="submit" class="btn btn-danger">Eliminar</button>
+        </form>
+
+        <a asp-action="Index" class="btn btn-secondary">
+            Cancelar
+        </a>
+    </div>
+
+</div>
+

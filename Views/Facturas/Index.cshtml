@@ -1,0 +1,43 @@
+﻿@model IEnumerable<ProyectoFinal.Models.Factura>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+
+    <title>Index</title>
+
+<table class="table crud-table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.IdPasajero)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IdMedioPago)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                    @item.Pasajero.Nombre
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IdMedioPago)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.IdFactura">Editar</a> |
+                <a asp-action="Details" asp-route-id="@item.IdFactura">Detalles</a> |
+                <a asp-action="Delete" asp-route-id="@item.IdFactura">Eliminar</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+
+<p class="create-new">
+    <a asp-action="Create">Nueva Factura</a>
+</p>
